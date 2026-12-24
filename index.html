@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Front Porch</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Test page for a private family photo feed. Not a live product.">
+<style>
+@font-face{font-family:Fredoka;font-weight:600;font-display:swap;src:url(fonts/fredoka-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Nunito Sans";font-weight:400;font-display:swap;src:url(fonts/nunito-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Nunito Sans";font-weight:700;font-display:swap;src:url(fonts/nunito-sans-latin-700-normal.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#13203a);--ink:light-dark(#14284b,#f4f6fb);--sun:light-dark(#ffcf3f,#1c2f55);--card:light-dark(#fff,#0f1a30);--line:light-dark(#c9d2e2,#40547e);--red:#d5352b;--blue:light-dark(#2459c4,#274f9f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,"Trebuchet MS",sans-serif;font-weight:600;line-height:1.08;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,52px)}h2{font-size:clamp(28px,4vw,38px)}h3{font-size:21px}
+p{margin:0 0 1em;max-width:62ch}
+.band{padding:clamp(32px,5vw,68px) max(5vw,16px)}.in{max-width:1120px;margin:auto}
+.sun{background:var(--sun)}.blue{background:var(--blue);color:#fff}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.brand{font:600 24px/1.2 Fredoka,"Trebuchet MS",sans-serif;margin:0 0 20px}.brand span{font:400 15px "Nunito Sans",sans-serif}
+.note{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:15px;padding:5px 14px;border-radius:99px;margin-bottom:18px}
+a.go,button{display:inline-flex;align-items:center;min-height:46px;border:0;border-radius:99px;padding:0 24px;font:700 16px "Nunito Sans",sans-serif;background:var(--red);color:#fff;text-decoration:none;cursor:pointer}
+:focus-visible{outline:3px solid #2459c4;outline-offset:3px;box-shadow:0 0 0 3px #fff}
+.feed{background:var(--card);border-radius:24px;padding:18px;box-shadow:0 14px 0 #14284b2e;max-width:460px;width:100%;margin:auto}
+.ask{background:var(--sun);border-radius:14px;padding:14px;margin-bottom:14px}.ask p{margin:0 0 10px}.ask b{font-size:19px}.ask div{display:flex;gap:8px;flex-wrap:wrap}.ask .no{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}[hidden]{display:none!important}
+.feed svg{display:block;width:100%;border-radius:14px}
+.who{display:flex;justify-content:space-between;font-weight:700;margin:0 0 10px}.who span:last-child{font-weight:400}
+ul{list-style:none;margin:14px 0;padding:0}li{margin:6px 0;overflow-wrap:anywhere}
+form{display:flex;gap:8px;flex-wrap:wrap}label{width:100%;font-size:15px;font-weight:700}
+input{flex:1 1 150px;min-height:46px;border:2px solid var(--line);border-radius:99px;padding:0 16px;font:16px "Nunito Sans",sans-serif;background:var(--bg);color:var(--ink)}
+small{display:block;font-size:14px;margin-top:12px}
+.price{font:600 clamp(48px,8vw,76px)/1 Fredoka,sans-serif;margin:0 0 .2em}
+.list li{padding:12px 0;margin:0;border-bottom:1px solid var(--line)}
+@media(max-width:680px){.two,.three{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<header class="band sun"><div class="in two"><div>
+<p class="brand">Front Porch <span>(working name)</span></p>
+<span class="note">Test page. The app isn’t ready to use yet</span>
+<h1>Share the kids’ photos with family, from your own server</h1>
+<p>Front Porch is a private photo feed you run at home. Only people you approve get in. Grandma needs no app and no password to start.</p>
+<a class="go" href="#how">See how it works</a></div>
+<div class="feed"><div class="ask"><p id="q" role="status" tabindex="-1">Grandma’s iPad wants in. Does her screen show <b>4821</b>?</p><div id="yn"><button type="button" id="yes">Approve</button><button type="button" id="no" class="no">Not her</button></div></div><p class="who"><span>Beach day</span><span>Sunday</span></p>
+<svg viewBox="0 0 420 280" role="img" aria-label="Illustration of a child building a sandcastle by the sea"><defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#5cb8ea"/><stop offset="1" stop-color="#cdeefa"/></linearGradient></defs><path fill="url(#s)" d="M0 0h420v150H0z"/><circle cx="345" cy="52" r="27" fill="#fff0a8"/><path fill="#fff" opacity=".85" d="M50 66q8-24 32-16 16-24 38-2 24-4 24 18z"/><path fill="#2a83bd" d="M0 138h420v60H0z"/><path fill="#58aedb" d="M0 164q55-14 110 0t110 0 110 0 90 0v36H0z"/><path fill="#f6d58e" d="M0 194q110-26 220-6t200-8v100H0z"/><path fill="#e5bb6a" d="M0 252q160-30 420-8v36H0z"/><path fill="#e0b05c" d="M242 248v-54h15v-12h12v12h14v-28h13v-10h12v10h13v28h14v-12h12v12h15v54z"/><path fill="#c8944a" d="M320 194h14v-12h12v12h15v54h-41zM290 248v-18q10-15 20 0v18z"/><path stroke="#6b4a2a" stroke-width="3" d="M302 156v-34"/><path fill="#d5352b" d="M303 122l28 9-28 10z"/><path fill="#c98658" d="M160 190q30 8 58 24l-5 10q-34-10-60-16zM128 232q-6 20 30 22h36v-14h-30z"/><path fill="#d5352b" d="M118 180q24-14 46 2l6 58h-56z"/><path fill="#ab2820" d="M118 180q-6 30-4 60h20q-8-32 0-64z"/><circle cx="142" cy="152" r="24" fill="#d99a6c"/><path fill="#ffcf3f" d="M117 150q0-29 26-29t25 27l18 5q-34 7-69-3z"/><path fill="#2459c4" d="M208 230h30l-5 30h-20z"/><path fill="none" stroke="#173f92" stroke-width="3" d="M208 230q15-24 30 0"/></svg>
+<ul id="cs"><li><b>Aunt Jo</b> That castle has a better kitchen than mine.</li></ul>
+<form id="f" hidden><label for="c">Reply as Grandma</label><input id="c" maxlength="140" autocomplete="off" placeholder="So big already!"><button>Send</button></form>
+<small id="st" role="status">This is a sample family. Nothing you do here is saved.</small></div></div></header>
+<main>
+<section class="band" id="how"><div class="in"><h2>How Grandma gets in</h2><div class="three">
+<div><h3>You send a personal link</h3><p>The link only lets her ask to come in. It shows no photos by itself.</p></div>
+<div><h3>You approve her device</h3><p>Her screen shows a 4-digit code. If it matches yours, tap Approve and she’s in.</p></div>
+<div><h3>Next time is quicker</h3><p>She can turn on Face ID, a fingerprint or a password, so she won’t have to wait for you again.</p></div></div></div></section>
+<section class="band blue"><div class="in two" style="align-items:start"><div><h2>Only people you approve get in</h2><p>If a link gets forwarded, whoever opens it has to ask you first. You can see each person’s devices and remove one at any time.</p><p>Photos are saved on your own drives, and location details are stripped out when you post.</p></div><div><h3>What we can’t promise</h3><p>Someone you approve can still save a photo or take a screenshot. No app can fully stop that, so approve people you trust.</p><p>To reach your server away from home, the current plan uses Cloudflare. Photos pass through its network on the way, but they’re stored at your house.</p></div></div></section>
+<section class="band"><div class="in two"><div><p class="price">$49 a year</p><p>This is the planned price for encrypted offsite backup and easy remote access. We’re still testing whether it’s right. Inviting more relatives wouldn’t cost extra.</p></div>
+<div><h3>Good to know before you ask</h3><ul class="list"><li>The first version is photos and comments. Video and chat aren’t in it.</li><li>If your server or internet is down, the feed is down too.</li><li>Newest photos come first, with no ads and no algorithm.</li><li>Offsite backup is planned, not built.</li><li>Keep your original photos somewhere else during the test.</li></ul></div></div></section>
+<section class="band sun"><div class="in"><h2>This is only a test</h2><p>Front Porch is a working name and will change before launch. We aren’t taking sign-ups or payments, and this page doesn’t ask for your details.</p></div></section>
+</main>
+<script>{const f=document.getElementById('f'),c=document.getElementById('c'),q=document.getElementById('q'),yn=document.getElementById('yn');const done=(t,ok)=>{q.textContent=t;yn.hidden=true;f.hidden=!ok;ok?c.focus({preventScroll:true}):q.focus({preventScroll:true})};document.getElementById('yes').onclick=()=>done('Grandma is in. Now try a reply as her.',true);document.getElementById('no').onclick=()=>done('Blocked. That device never saw a photo.',false);f.addEventListener('submit',e=>{e.preventDefault();const v=c.value.trim();if(!v){c.focus();return}const l=document.createElement('li'),b=document.createElement('b');b.textContent='Grandma ';l.append(b,v);const u=document.getElementById('cs');u.append(l);while(u.children.length>4)u.children[1].remove();c.value='';document.getElementById('st').textContent='Posted here only. In the real app, the whole family would see it.'})}</script>
+</body></html>
